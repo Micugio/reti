@@ -1,6 +1,8 @@
 #!/bin/bash
 # Configure network
-ip address add 192.168.0.214/24 dev eth0
+ip address add 192.168.2.214/24 dev eth0
+ip link set eth0 up
+route add default gw 192.168.2.1 dev eth0
 
 # Start Ollama service in background (model already pre-downloaded in Docker image)
 ollama serve &

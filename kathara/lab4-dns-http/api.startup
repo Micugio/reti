@@ -1,6 +1,8 @@
 #!/bin/bash
 # Configure network
-ip address add 192.168.0.212/24 dev eth0
+ip address add 192.168.2.212/24 dev
+ip link set eth0 up
+route add default gw 192.168.2.1 dev eth0
 
 # Start the API service (dependencies already installed in Docker image)
 cd /opt/api

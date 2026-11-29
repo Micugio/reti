@@ -22,6 +22,8 @@ On your own PC, install [Docker](https://www.docker.com/) and [Kathara](https://
 
 ## Labs
 
+#### **NOTA: ogni volta che faccio una modifica ai file devo fermare e restartare il lab di Kathara.**
+
 | Folder                    | Lesson | Content                                                                             |
 | ------------------------- | ------ | ----------------------------------------------------------------------------------- |
 | `lab3-two-pcs`            | 3      | Two PCs in one collision domain, `ping`                                             |
@@ -57,9 +59,7 @@ route                          # mostra la tabella di routing di pc1
 
 The `lab4-dns-http` and `lab5-dns-http-routed` labs use the `api`, `frontend` and `llm` images from `ghcr.io/marrocco-simone/reti-lab-kathara`. The GitHub workflow `.github/workflows/images.yml` builds them from `lab4-dns-http`. Kathara downloads them the first time you run `./start-lab.sh`. Wireshark is on `http://localhost:3000`.
 
-
-
-*NOTA:* per fare il primo es del lab6 ho modificato i seguenti file:
+**NOTA:** per fare il primo es del lab6 ho modificato i seguenti file:
 - dhcpd.conf
 - dhcp_it_1.startup
 - pc1.startup

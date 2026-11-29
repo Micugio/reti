@@ -6,5 +6,5 @@ ip link set eth0 up
 ip a add 192.168.2.101/24 dev eth1
 ip link set eth1 up
 
-# Se voglio raggiungere la rete 192.168.1.0(=pc2) delego all'host 192.168.2.100(=r2)
+# Se voglio raggiungere la rete di pc2 (192.168.1.0) delego al route r2 (192.168.2.100)
 ip route add 192.168.1.0/24 via 192.168.2.100

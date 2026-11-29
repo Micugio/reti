@@ -1,0 +1,14 @@
+ip a add 192.168.0.1/24 dev eth0
+ip link set eth0 up
+
+ip a add 192.168.10.1/24 dev eth1
+ip link set eth1 up
+
+ip a add  192.168.30.1/24 dev eth2
+ip link set eth2 up
+
+# Se voglio raggiungere la rete IT (192.168.1.0) delego al route r_it (192.168.2.100)
+ip route add 192.168.1.0/24 via 192.168.10.2
+
+# Se voglio raggiungere la rete NET (192.168.2.0) delego al route r_net (192.168.30.2)
+ip route add 192.168.2.0/24 via 192.168.30.2
