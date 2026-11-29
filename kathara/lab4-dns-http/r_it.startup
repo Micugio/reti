@@ -12,3 +12,6 @@ ip route add 192.168.0.0/24 via 192.168.10.1
 
 # Se voglio raggiungere la rete NET (192.168.2.0) delego al route r_net (192.168.20.2)
 ip route add 192.168.2.0/24 via 192.168.20.2
+
+# Se voglio raggiungere la rete LINK_RN (192.168.30.0) delego al route r_root (192.168.10.1)
+ip route add 192.168.30.0/24 via 192.168.10.1
