@@ -6,12 +6,12 @@ $TTL 60000
                         3600000 ; expire
                         15 ; negative cache ttl
                         )
-@                          IN      	NS      	dnsstart.startup.net.
-dnsstart.startup.net.      IN      	A       	192.168.0.22
-pc2.startup.net.		   IN		A		192.168.0.222
-localstart.startup.net.	   IN		A		192.168.0.220
+@                          IN      	NS      dnsstart.startup.net.
+dnsstart.startup.net.      IN      	A       192.168.2.22   ; Indirizzo IP di dnsstart
+pc2.startup.net.		   IN		A		192.168.2.222  ; Indirizzo IP di pc2
+localstart.startup.net.	   IN		A		192.168.2.220  ; Indirizzo IP di localstart
 
 ; Service nodes for tutorial exercises
-api.startup.net.		   IN		A		192.168.0.212
-frontend.startup.net.	   IN		A		192.168.0.213
-llm.startup.net.		   IN		A		192.168.0.214
+api.startup.net.		   IN		A		192.168.2.212  ; Indirizzo IP di api (nella rete NET)
+frontend.startup.net.	   IN		A		192.168.2.213  ; Indirizzo IP di frontend (nella rete NET)
+llm.startup.net.		   IN		A		192.168.2.214  ; Indirizzo IP di llm (nella rete NET)

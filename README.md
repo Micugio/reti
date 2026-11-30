@@ -33,19 +33,18 @@ On your own PC, install [Docker](https://www.docker.com/) and [Kathara](https://
 | `lab6-ospf-dhcp`          | 6      | The same LANs with 8 routers: OSPF routing, DHCP for pc1, link and router failures  |
 | `lab6-ospf-dhcp-solution` | 6      | The solution of `lab6-ospf-dhcp`                                                    |
 
-The slides are in `lab4-dns-http/slides.pdf` and `lab5-dns-http-routed/slides.pdf`.
-
 ## Commands
 
 ### Shell di Kathara
 ```bash
-kathara lstart --noterminals   # start the lab in the current folder
-kathara lclean                 # stop the lab
+kathara lstart --noterminals   # avvia il lab in the current folder
+kathara lclean                 # ferma il lab (NOTA: da eseguire nella cartella corrente)
+kathara wipe                   # ferma il lab (NOTA: puoi eseguire questo comanda da qualsiasi cartella)
 ./start-lab.sh                 # script per avviare lab (NOTA: contiene già "kathara lstart --noterminals")
 ./stop-lab.sh                  # script per fermare lab (NOTA: contiene già "kathara lclean")
 kathara list                   # lista di pc nella cartella corrente
-kathara connect pc1            # open a terminal on pc1
-nslookup google.com            # indirizzi ip di google
+kathara connect pc1            # apre il terminale di pc1
+nslookup google.com            # restituisce gli indirizzi ip di google
 ```
 
 ### Shell di pc1
@@ -55,6 +54,7 @@ ip addr                        # mostra ip di pc1
 ping <ip pc2>                  # misura il ping tra due pc (serve per verificare se sono connessi) -> NOTA: scrivere tra le "<>"l'indirizzo ip del pc2
 traceroute <ip pc2>            # mostra il percorso per raggiungere pc2 -> NOTA: scrivere tra le "<>" l'indirizzo ip del pc2
 route                          # mostra la tabella di routing di pc1
+dig <ip pc2>                   # mostra la query dns tra pc1 e pc2
 ```
 
 The `lab4-dns-http` and `lab5-dns-http-routed` labs use the `api`, `frontend` and `llm` images from `ghcr.io/marrocco-simone/reti-lab-kathara`. The GitHub workflow `.github/workflows/images.yml` builds them from `lab4-dns-http`. Kathara downloads them the first time you run `./start-lab.sh`. Wireshark is on `http://localhost:3000`.

@@ -7,7 +7,7 @@ $TTL    60000
                         0 ; negative cache ttl
                         )
 @                    IN      NS      dnsnet.net.
-dnsnet.net.          IN      A       192.168.0.2
+dnsnet.net.          IN      A       192.168.2.2   ; Indirizzo IP di dnsnet
 
 startup.net.          IN     NS      dnsstart.startup.net.
-dnsstart.startup.net. IN     A       192.168.0.22
+dnsstart.startup.net. IN     A       192.168.2.22  ; Indirizzo IP di dnsstart
