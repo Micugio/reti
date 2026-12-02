@@ -1,4 +1,4 @@
 # pc1 - IT network (192.168.1.0/24)
 # TODO: get the address from DHCP
 
-dhclient eth0
+dhclient eth0   # nessun indirizzo, nessun gateway, nessun DNS. Gli dico solo che deve fare la richiesta DHCP su eth0
